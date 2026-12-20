@@ -1,5 +1,7 @@
 # Unity 红点系统 (RedDotSystem)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 一个功能完整的Unity红点管理系统，支持层级结构、自动传播和可视化编辑器工具。
 
 ## 功能特性
